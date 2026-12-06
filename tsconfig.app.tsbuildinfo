@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/firebase.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/assignmentspage.tsx","./src/components/dashboard.tsx","./src/components/masterdatacrud.tsx","./src/components/timetablepage.tsx","./src/data/seeddata.ts","./src/services/dataservice.ts","./src/utils/scheduler.ts"],"version":"5.7.3"}
